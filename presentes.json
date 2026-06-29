@@ -1,0 +1,39 @@
+[
+    {
+        "nome": "joana",
+        "parentesco": "amiga",
+        "aniversario": "15/03",
+        "presentes": [
+            {
+                "item": "Livro",
+                "status": "sugestão"
+            },
+            {
+                "item": "Fone",
+                "status": "comprado"
+            },
+            {
+                "item": "cama",
+                "status": "comprado"
+            }
+        ]
+    },
+    {
+        "nome": "julia",
+        "parentesco": "prima",
+        "aniversario": "09/08",
+        "presentes": []
+    },
+    {
+        "nome": "Carlos",
+        "parentesco": "Noivo",
+        "aniversario": "06/10",
+        "presentes": []
+    },
+    {
+        "nome": "George",
+        "parentesco": "Amigo",
+        "aniversario": "14/04",
+        "presentes": []
+    }
+]
